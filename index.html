@@ -87,6 +87,7 @@
             <h3>Game Engines</h3>
             <ul class="tag-list">
               <li>Unreal Engine 5 (C++ &amp; Blueprints)</li>
+              <li>OpenXR (VR)</li>
               <li>Unity (C# &amp; Universal Render Pipeline)</li>
             </ul>
           </article>
@@ -122,6 +123,44 @@
         </div>
 
         <div class="projects-grid">
+          <!-- Featured Project: Final Year Dissertation -->
+          <article class="project-card featured">
+            <!-- Media placeholder (uncomment once you add assets/vr-inventory.mp4 or .png):
+            <video src="assets/vr-inventory.mp4" autoplay loop muted playsinline controls aria-label="Reusable Diegetic VR Inventory &amp; Shop System walkthrough"></video>
+            or:
+            <img src="assets/vr-inventory.png" alt="Reusable Diegetic VR Inventory &amp; Shop System in Unreal Engine 5">
+            -->
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Final Year Dissertation (CO6008)</span>
+                <span class="project-date">2025 &ndash; 2026</span>
+              </div>
+              <h3>Reusable Diegetic VR Inventory &amp; Shop System</h3>
+              <ul class="project-points">
+                <li>Architected a modular, data-driven 3D shop and body-relative inventory framework in Unreal Engine 5 (C++ &amp; OpenXR) to eliminate immersion-breaking 2D menu overlays in VR.</li>
+                <li>Decoupled item data from gameplay logic via a custom <code>FItemData</code> (<code>FTableRowBase</code>) C++ struct and Composite Data Table (<code>DT_ItemDatabase</code>), enabling non-programmers to adjust item prices, weights, and meshes without recompiling.</li>
+                <li>Implemented zero-dependency VR interaction using UE5 runtime reflection (<code>FindPropertyByName</code> / <code>FMulticastDelegateProperty</code>) and <code>BPI_Interactable</code>, paired with physics-first <code>UStaticMeshComponent</code> actors, Buy/Sell trays, a diegetic smartphone checkout loop, and anti-theft perimeter triggers.</li>
+                <li>Validated via black-box functional testing and an N=9 user evaluation study, scoring 72.7/100 on the normalized Immersive UI Usability Index (above the 68.0 SUS benchmark) with 4.22/5 for both direct manipulation and visual context clarity.</li>
+              </ul>
+              <div class="project-footer">
+                <ul class="tag-list compact">
+                  <li>Unreal Engine 5</li>
+                  <li>C++</li>
+                  <li>OpenXR</li>
+                  <li>Data Tables</li>
+                  <li>VR</li>
+                </ul>
+                <!-- Project links placeholder (uncomment and replace URLs when ready):
+                <div class="project-links">
+                  <a class="repo-link" href="https://github.com/lewishamiltonmills/REPO_NAME" target="_blank" rel="noopener noreferrer">View Repo &rarr;</a>
+                  <a class="repo-link" href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener noreferrer">YouTube Walkthrough &rarr;</a>
+                </div>
+                -->
+              </div>
+            </div>
+          </article>
+
           <!-- Project 1 -->
           <article class="project-card">
             <!-- Replace .media-placeholder with <img src="assets/tether-game.gif" alt="Physics-Based 3D Twin-Stick Tether Game gameplay"> -->
@@ -136,7 +175,7 @@
 
             <div class="project-body">
               <div class="project-meta">
-                <span class="project-type">Final Year Project</span>
+                <span class="project-type">University Project</span>
                 <span class="project-date">2025 &ndash; 2026</span>
               </div>
               <h3>Physics-Based 3D Twin-Stick Tether Game</h3>
