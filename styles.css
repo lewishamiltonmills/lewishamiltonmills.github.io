@@ -328,6 +328,9 @@ a:hover {
 
 .project-card.featured {
   grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: stretch;
   border-color: rgba(56, 189, 248, 0.35);
 }
 
@@ -358,6 +361,17 @@ a:hover {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-bottom: 1px solid var(--border);
+}
+
+.project-card.featured video,
+.project-card.featured img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background-color: #090d12;
+  border-bottom: none;
+  border-right: 1px solid var(--border);
 }
 
 .placeholder-inner {
@@ -552,6 +566,18 @@ a:hover {
   .skills-grid,
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card.featured {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .project-card.featured video,
+  .project-card.featured img {
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
   }
 
   .hero {
